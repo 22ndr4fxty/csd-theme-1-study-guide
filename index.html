@@ -1,0 +1,1726 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>公民與社會發展科・主題一「一國兩制」下的香港・四課學習指南</title>
+<style>
+  :root{
+    --hong:#9f1f2c;            /* 中國紅 */
+    --hong-dark:#6f1019;
+    --gold:#c9a227;            /* 金 */
+    --gold-light:#f2e3b6;
+    --ink:#2b2320;             /* 墨 */
+    --paper:#faf6ee;           /* 紙 */
+    --card:#ffffff;
+    --line:#e5dcc8;
+    --green:#2e7d4f;
+    --blue:#2b5f8a;
+    --grey:#6b6259;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"Noto Serif TC","Songti TC","PMingLiU","STSong",serif;
+    background:var(--paper);color:var(--ink);line-height:1.9;
+  }
+  /* ---------- 頂部導航 ---------- */
+  .topbar{
+    position:sticky;top:0;z-index:50;
+    background:linear-gradient(120deg,var(--hong-dark),var(--hong));
+    box-shadow:0 2px 12px rgba(0,0,0,.25);
+  }
+  .topbar-inner{
+    max-width:1100px;margin:0 auto;padding:.55rem 1rem;
+    display:flex;flex-wrap:wrap;gap:.35rem .6rem;align-items:center;
+  }
+  .topbar .brand{
+    color:#fff;font-weight:700;letter-spacing:.08em;margin-right:auto;
+    font-size:.98rem;
+  }
+  .topbar a{
+    color:#f7ead7;text-decoration:none;font-size:.92rem;
+    padding:.28rem .75rem;border-radius:999px;border:1px solid rgba(255,255,255,.35);
+    transition:.2s;white-space:nowrap;
+  }
+  .topbar a:hover{background:#fff;color:var(--hong);border-color:#fff}
+
+  /* ---------- 首頁 ---------- */
+  .hero{
+    background:
+      radial-gradient(1200px 500px at 85% -10%,rgba(201,162,39,.28),transparent 60%),
+      linear-gradient(160deg,#fdf8ec 0%,#f4e7cd 100%);
+    border-bottom:4px solid var(--gold);
+    text-align:center;padding:4.2rem 1rem 3.4rem;position:relative;overflow:hidden;
+  }
+  .hero::after{
+    content:"";position:absolute;left:0;right:0;bottom:-2px;height:10px;
+    background:repeating-linear-gradient(-45deg,var(--hong) 0 14px,var(--gold) 14px 28px);
+    opacity:.55;
+  }
+  .hero .kicker{
+    display:inline-block;background:var(--hong);color:#fff;
+    padding:.3rem 1.2rem;border-radius:999px;letter-spacing:.15em;font-size:.95rem;
+    box-shadow:0 4px 14px rgba(159,31,44,.35);
+  }
+  .hero h1{
+    font-size:clamp(1.9rem,4.5vw,3.2rem);margin:1.1rem 0 .4rem;color:var(--hong-dark);
+    letter-spacing:.06em;
+  }
+  .hero .sub{font-size:clamp(1.05rem,2vw,1.3rem);color:var(--grey)}
+  .hero p.desc{
+    max-width:720px;margin:1.1rem auto 1.8rem;font-size:1.02rem;color:#5a5147;
+  }
+  .btn{
+    display:inline-block;background:var(--hong);color:#fff;text-decoration:none;
+    padding:.7rem 2rem;border-radius:999px;font-size:1.05rem;letter-spacing:.1em;
+    box-shadow:0 6px 18px rgba(159,31,44,.4);transition:.25s;
+  }
+  .btn:hover{background:var(--hong-dark);transform:translateY(-2px)}
+  .hero .stamp{
+    margin-top:2.2rem;display:flex;justify-content:center;gap:.8rem;flex-wrap:wrap;
+  }
+  .hero .stamp span{
+    background:#fff;border:1.5px solid var(--gold);color:var(--hong-dark);
+    border-radius:8px;padding:.3rem 1rem;font-size:.92rem;box-shadow:0 2px 6px rgba(0,0,0,.06);
+  }
+
+  /* ---------- 通用 ---------- */
+  section{max-width:1100px;margin:0 auto;padding:2.6rem 1rem}
+  h2.step-title{
+    font-size:clamp(1.5rem,3vw,2.1rem);color:var(--hong-dark);
+    border-left:8px solid var(--gold);padding-left:1rem;margin-bottom:.4rem;letter-spacing:.05em;
+  }
+  .step-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:.6rem 1rem;margin-bottom:1.1rem}
+  .badge{
+    background:var(--hong);color:#fff;border-radius:6px;padding:.15rem .8rem;
+    font-size:.9rem;letter-spacing:.12em;
+  }
+  .lead{
+    background:linear-gradient(90deg,#fff7e0,#fff);
+    border:1px solid var(--gold-light);border-left:6px solid var(--gold);
+    border-radius:10px;padding:1rem 1.3rem;margin-bottom:1.8rem;color:#4d4336;font-size:1rem;
+  }
+  h3.sub{
+    color:var(--hong);font-size:1.25rem;margin:2rem 0 .8rem;letter-spacing:.06em;
+    display:flex;align-items:center;gap:.6rem;
+  }
+  h3.sub::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--gold);flex:none}
+  p{margin:.5rem 0}
+  .muted{color:var(--grey);font-size:.95rem}
+
+  /* ---------- 卡片 ---------- */
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem;margin:1rem 0}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:12px;
+    padding:1.1rem 1.2rem;box-shadow:0 3px 10px rgba(0,0,0,.05);position:relative;transition:.25s;
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:0 10px 22px rgba(0,0,0,.10);border-color:var(--gold)}
+  .card h4{color:var(--hong-dark);font-size:1.05rem;margin-bottom:.5rem}
+  .card ul{list-style:none;padding:0}
+  .card li{padding-left:1.3rem;position:relative;margin:.4rem 0;font-size:.97rem}
+  .card li::before{content:"◆";position:absolute;left:0;top:0;color:var(--gold);font-size:.75rem;line-height:2}
+
+  /* ---------- 重點框 ---------- */
+  .keybox{
+    background:#fff8f0;border:1.5px solid var(--hong);border-radius:12px;
+    padding:1.2rem 1.4rem;margin:1.2rem 0;
+  }
+  .keybox .kb-title{
+    display:inline-block;background:var(--hong);color:#fff;border-radius:6px;
+    padding:.1rem .9rem;font-size:.9rem;letter-spacing:.12em;margin-bottom:.6rem;
+  }
+  .keybox p{color:#533c2f}
+
+  /* ---------- 時間線 ---------- */
+  .timeline{position:relative;margin:1.4rem 0 1.4rem 1.2rem;padding-left:1.6rem}
+  .timeline::before{
+    content:"";position:absolute;left:0;top:6px;bottom:6px;width:4px;
+    background:linear-gradient(var(--hong),var(--gold));
+    border-radius:2px;
+  }
+  .tl-item{position:relative;margin-bottom:1.1rem}
+  .tl-item::before{
+    content:"";position:absolute;left:-1.6rem;top:.55em;width:14px;height:14px;
+    border-radius:50%;background:#fff;border:4px solid var(--hong);
+  }
+  .tl-item .tl-time{
+    display:inline-block;background:var(--hong);color:#fff;border-radius:6px;
+    padding:.05rem .8rem;font-size:.92rem;letter-spacing:.08em;margin-bottom:.3rem;
+  }
+  .tl-item .tl-body{
+    background:var(--card);border:1px solid var(--line);border-radius:10px;
+    padding:.9rem 1.1rem;box-shadow:0 2px 8px rgba(0,0,0,.05);
+  }
+  .tl-item .tl-body b{color:var(--hong-dark)}
+  .tl-item .tl-body ul{padding-left:1.4rem;margin:.3rem 0}
+  .tl-item .tl-body li{margin:.25rem 0;font-size:.97rem}
+
+  /* ---------- 表格 ---------- */
+  .table-wrap{overflow-x:auto;margin:1.2rem 0;border-radius:10px;box-shadow:0 3px 12px rgba(0,0,0,.08)}
+  table{border-collapse:collapse;width:100%;background:#fff;min-width:640px}
+  caption{
+    caption-side:top;text-align:left;color:var(--hong-dark);font-weight:700;
+    padding:.5rem .2rem;font-size:1.02rem;
+  }
+  th{
+    background:var(--hong);color:#fff;padding:.65rem .9rem;font-size:.98rem;
+    letter-spacing:.06em;white-space:nowrap;
+  }
+  td{padding:.6rem .9rem;border-bottom:1px solid var(--line);font-size:.95rem;vertical-align:top}
+  tbody tr:nth-child(even){background:#fdf6ec}
+  tbody tr:hover{background:var(--gold-light)}
+  .ok{color:var(--green);font-weight:700}
+  .half{color:var(--gold);font-weight:700}
+  .no{color:var(--hong);font-weight:700}
+
+  /* ---------- 步驟總覽 ---------- */
+  .overview{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.1rem;margin-top:1.6rem}
+  .ov-card{
+    background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;
+    text-decoration:none;color:var(--ink);box-shadow:0 3px 10px rgba(0,0,0,.06);transition:.25s;
+  }
+  .ov-card:hover{transform:translateY(-5px);box-shadow:0 12px 26px rgba(0,0,0,.12)}
+  .ov-top{background:linear-gradient(120deg,var(--hong),var(--hong-dark));color:#fff;padding:1rem 1.2rem}
+  .ov-top .num{font-size:2.1rem;font-weight:700;opacity:.95}
+  .ov-top .num small{font-size:1rem;margin-left:.4rem;letter-spacing:.15em;opacity:.9}
+  .ov-body{padding:1rem 1.2rem 1.2rem}
+  .ov-body h4{color:var(--hong-dark);font-size:1.08rem;margin-bottom:.3rem}
+  .ov-body p{font-size:.93rem;color:var(--grey)}
+
+  /* ---------- 領域徽章 ---------- */
+  .chipwall{display:flex;flex-wrap:wrap;gap:.55rem;margin:1rem 0}
+  .chip{
+    background:#fff;border:1.5px solid var(--gold);border-radius:999px;
+    padding:.25rem 1rem;font-size:.92rem;color:var(--hong-dark);transition:.2s;
+  }
+  .chip:hover{background:var(--gold);color:#fff;border-color:var(--gold)}
+
+  /* ---------- 流程圖 ---------- */
+  .flow{display:flex;flex-direction:column;gap:0;margin:1.2rem 0}
+  .flow-item{
+    background:var(--card);border:1.5px solid var(--line);border-radius:12px;
+    padding:1rem 1.3rem;position:relative;
+  }
+  .flow-item + .flow-item{margin-top:1.1rem}
+  .flow-item + .flow-item::before{
+    content:"▼";position:absolute;top:-1.35rem;left:50%;transform:translateX(-50%);
+    color:var(--hong);font-size:.95rem;
+  }
+  .flow-item h4{color:var(--hong-dark);margin-bottom:.3rem}
+
+  /* ---------- 測驗 ---------- */
+  .quiz{background:linear-gradient(160deg,#fffdf6,#f6ecd8);border:1px solid var(--gold-light);border-radius:16px;padding:1.6rem}
+  .q-block{background:#fff;border:1px solid var(--line);border-radius:12px;padding:1.1rem 1.3rem;margin:1rem 0}
+  .q-block h4{color:var(--ink);font-size:1.03rem;margin-bottom:.6rem}
+  .q-block h4 .qnum{color:var(--hong);margin-right:.4rem}
+  .opts label{
+    display:block;margin:.35rem 0;padding:.45rem .9rem;border:1.5px solid var(--line);
+    border-radius:8px;cursor:pointer;transition:.15s;font-size:.97rem;
+  }
+  .opts label:hover{border-color:var(--gold);background:#fffdf2}
+  .opts input{margin-right:.5rem;accent-color:var(--hong)}
+  .explain{display:none;margin-top:.7rem;background:#f1f8f1;border-left:5px solid var(--green);border-radius:8px;padding:.6rem .9rem;font-size:.94rem}
+  .q-block.right .explain{display:block;background:#f1f8f1;border-color:var(--green)}
+  .q-block.wrong .explain{display:block;background:#fdf1f1;border-color:var(--hong)}
+  .q-block.answered .opts label{pointer-events:none;opacity:.75}
+  .q-block.answered .opts label.correct{border-color:var(--green);background:#eef7ef;opacity:1;color:var(--green);font-weight:700}
+  .q-block.answered .opts label.chosen-wrong{border-color:var(--hong);background:#fdf0f0;opacity:1;color:var(--hong)}
+  .quiz-actions{display:flex;gap:1rem;flex-wrap:wrap;align-items:center;margin-top:1.4rem}
+  .quiz-actions .btn2{
+    background:var(--hong);color:#fff;border:none;cursor:pointer;border-radius:999px;
+    padding:.6rem 1.8rem;font-size:1rem;letter-spacing:.1em;font-family:inherit;transition:.2s;
+  }
+  .quiz-actions .btn2:hover{background:var(--hong-dark)}
+  .quiz-actions .btn2.ghost{background:#fff;color:var(--hong);border:1.5px solid var(--hong)}
+  .score{
+    background:var(--gold-light);border:1.5px solid var(--gold);border-radius:10px;
+    padding:.5rem 1.2rem;font-weight:700;color:var(--hong-dark);display:none;
+  }
+  .group-wrap[hidden],.final-panel[hidden]{display:none}
+  .group-title{
+    color:var(--hong-dark);font-weight:700;font-size:1.18rem;letter-spacing:.12em;
+    margin:1.8rem 0 .9rem;padding-bottom:.45rem;border-bottom:2px dashed var(--gold);
+    display:flex;align-items:center;gap:.6rem;
+  }
+  .group-title::before{content:"◆";color:var(--gold);font-size:1rem}
+  .btn2:disabled{opacity:.55;cursor:not-allowed}
+  .btn2.gold{
+    background:linear-gradient(120deg,#c9a227,#a8841a);color:#fff;border:none;
+    box-shadow:0 4px 12px rgba(201,162,39,.45);
+  }
+  .btn2.gold:hover{background:#8f6e10}
+  .next-btn{display:none}
+  .next-btn.shown{display:inline-block}
+  .final-panel{
+    margin-top:1.8rem;background:linear-gradient(120deg,#fff8ec,#f6e9cd);
+    border:2px solid var(--gold);border-radius:14px;padding:1.5rem 1.6rem;text-align:center;
+    box-shadow:0 6px 18px rgba(201,162,39,.25);
+  }
+  .final-panel h4{color:var(--hong-dark);font-size:1.25rem;margin-bottom:.5rem;letter-spacing:.1em}
+  .final-panel .final-score{font-size:1.7rem;color:var(--hong);font-weight:700;margin:.4rem 0}
+  .final-panel p{color:#5a5147;max-width:640px;margin:.4rem auto 1rem}
+  .final-panel #final-wrong-note{color:var(--hong);font-weight:700;margin:.2rem auto .8rem}
+  .wrong-summary{
+    display:inline-block;background:var(--hong);color:#fff;border-radius:999px;
+    padding:.3rem 1.2rem;font-size:.95rem;margin:.6rem 0 .4rem;letter-spacing:.08em;
+  }
+  .wrong-empty{
+    background:#fff;border:1.5px dashed var(--line);border-radius:12px;
+    padding:1.4rem;text-align:center;color:var(--grey);margin:1rem 0;
+  }
+  .wrong-card{
+    background:#fff;border:1px solid #ecc9c9;border-left:6px solid var(--hong);
+    border-radius:12px;padding:1rem 1.2rem;margin:1rem 0;box-shadow:0 3px 10px rgba(0,0,0,.05);
+  }
+  .wrong-card h4{color:var(--hong-dark);font-size:1.02rem;margin-bottom:.5rem}
+  .wrong-card h4 .qnum{color:var(--hong);margin-right:.4rem}
+  .wrong-row{display:flex;gap:.7rem 1.4rem;flex-wrap:wrap;margin:.4rem 0 .6rem}
+  .wrong-your,.wrong-correct{
+    border-radius:8px;padding:.35rem .9rem;font-size:.95rem;font-weight:700;
+  }
+  .wrong-your{background:#fdf0f0;border:1px solid #e6b3b3;color:var(--hong)}
+  .wrong-correct{background:#f1f8f1;border:1px solid #b9d9bd;color:var(--green)}
+  .wrong-explain{
+    background:#f7f4ec;border-left:4px solid var(--gold);border-radius:6px;
+    padding:.55rem .9rem;font-size:.93rem;color:#5a5147;
+  }
+
+  /* ---------- 總結 ---------- */
+  .summary{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;margin:1.2rem 0}
+  .sum-card{background:var(--card);border-radius:12px;border-top:6px solid var(--gold);border:1px solid var(--line);padding:1.1rem 1.2rem;box-shadow:0 3px 10px rgba(0,0,0,.05)}
+  .sum-card h4{color:var(--hong-dark);margin-bottom:.35rem}
+  .sum-card p{font-size:.95rem;color:#5a5147}
+
+  footer{
+    background:var(--hong-dark);color:#f0ddc8;text-align:center;
+    padding:2.2rem 1rem;margin-top:3rem;font-size:.95rem;
+  }
+  footer .seal{
+    display:inline-block;border:3px solid var(--gold);color:var(--gold);
+    padding:.4rem .8rem;border-radius:8px;letter-spacing:.3em;margin-bottom:1rem;
+    transform:rotate(-3deg);font-weight:700;
+  }
+  footer p{color:#d8c4ac;margin:.2rem 0}
+
+  .to-top{position:fixed;right:1.2rem;bottom:1.2rem;background:var(--hong);color:#fff;width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center;text-decoration:none;font-size:1.2rem;box-shadow:0 6px 16px rgba(0,0,0,.3);z-index:40;transition:.2s}
+  .to-top:hover{background:var(--hong-dark)}
+  @media (max-width:640px){
+    .topbar .brand{width:100%}
+  }
+</style>
+</head>
+<body>
+
+<!-- 頂部導航 -->
+<nav class="topbar">
+  <div class="topbar-inner">
+    <span class="brand">公民與社會發展科・主題一</span>
+    <a href="#overview">四步總覽</a>
+    <a href="#step1">第一步・回歸歷程</a>
+    <a href="#step2">第二步・憲制關係</a>
+    <a href="#step3">第三步・國家安全</a>
+    <a href="#step4">第四步・政治體制</a>
+    <a href="#quiz">互動小測驗</a>
+    <a href="#wrongbook">錯題本</a>
+  </div>
+</nav>
+
+<!-- 首頁 -->
+<header class="hero">
+  <span class="kicker">主題一「一國兩制」下的香港</span>
+  <h1>四課完整學習指南</h1>
+  <div class="sub">香港問題的由來與回歸歷程｜憲制關係｜國家安全｜政治體制</div>
+  <p class="desc">
+    本指南把四份課堂筆記由淺入深整理成四個步驟，配合時間線、關係圖表與互動小測驗，
+    帶你一步步讀懂「一國兩制」下香港的過去、地位、安全與運作。
+  </p>
+  <a class="btn" href="#overview">開始學習</a>
+  <div class="stamp">
+    <span>循序漸進</span>
+    <span>圖表輔助</span>
+    <span>即時測驗</span>
+  </div>
+</header>
+
+<!-- 四步總覽 -->
+<section id="overview">
+  <div class="step-head">
+    <span class="badge">學習路線</span>
+  </div>
+  <h2 class="step-title">四步總覽：先讀甚麼、後讀甚麼</h2>
+  <div class="lead">
+    四份筆記其實環環相扣：先了解香港問題<strong>怎樣產生、怎樣解決</strong>，再了解回歸後
+    <strong>中央與特區的權力劃分</strong>，接着看特區<strong>如何維護國家安全</strong>，最後掌握
+    <strong>特區內部權力怎樣運作</strong>。建議按下列順序閱讀。
+  </div>
+  <div class="overview">
+    <a class="ov-card" href="#step1">
+      <div class="ov-top"><span class="num">壹<small>第一步</small></span></div>
+      <div class="ov-body">
+        <h4>香港問題的由來與回歸歷程</h4>
+        <p>三條不平等條約如何造成香港問題？中國如何透過談判與「一國兩制」收回香港？</p>
+      </div>
+    </a>
+    <a class="ov-card" href="#step2">
+      <div class="ov-top"><span class="num">貳<small>第二步</small></span></div>
+      <div class="ov-body">
+        <h4>國家與香港特區的憲制關係</h4>
+        <p>《憲法》與《基本法》是甚麼關係？中央管甚麼？特區自治甚麼？</p>
+      </div>
+    </a>
+    <a class="ov-card" href="#step3">
+      <div class="ov-top"><span class="num">叁<small>第三步</small></span></div>
+      <div class="ov-body">
+        <h4>香港特區對國家安全的維護</h4>
+        <p>甚麼是總體國家安全觀？《香港國安法》怎樣制定、由誰執行、有何意義？</p>
+      </div>
+    </a>
+    <a class="ov-card" href="#step4">
+      <div class="ov-top"><span class="num">肆<small>第四步</small></span></div>
+      <div class="ov-body">
+        <h4>香港特區的政治體制</h4>
+        <p>行政、立法、司法三權如何分工？行政長官與立法會議員怎樣產生？</p>
+      </div>
+    </a>
+  </div>
+</section>
+
+<!-- ================= 第一步 ================= -->
+<section id="step1">
+  <div class="step-head">
+    <span class="badge">學習重點一</span>
+    <h2 class="step-title" style="border-left:none;padding-left:0;margin:0">香港問題的由來與回歸歷程</h2>
+  </div>
+  <div class="lead">
+    這一課回答三個問題：<strong>香港為何會離開祖國？</strong>（三條不平等條約）
+    <strong>中國怎樣看待這段歷史？</strong>（不承認、待解決）
+    <strong>香港如何回歸祖國？</strong>（談判、「一國兩制」、《基本法》）。
+  </div>
+
+  <h3 class="sub">一・香港自古以來與中國的關係</h3>
+  <p><strong>重點句：</strong>香港自古以來是中國的一部分，即使在鴉片戰爭後被英國佔領，仍然是中國的領土。</p>
+  <div class="keybox">
+    <span class="kb-title">名詞解釋・領土</span>
+    <p>領土是指<strong>主權國家所管轄的範圍</strong>。判斷某地是否屬於某主權國家，可按以下六項原則確認：</p>
+  </div>
+  <div class="chipwall">
+    <span class="chip">血緣關係</span>
+    <span class="chip">語言系統</span>
+    <span class="chip">文化傳承</span>
+    <span class="chip">政府管轄權</span>
+    <span class="chip">駐軍權力</span>
+    <span class="chip">經濟管轄權</span>
+  </div>
+
+  <h3 class="sub">二・三條不平等條約與香港問題的由來</h3>
+  <div class="keybox">
+    <span class="kb-title">名詞解釋・不平等條約</span>
+    <p>不平等條約是指一些<strong>有損國家主權、締約國家權利義務不平等</strong>的國際條約和協定。</p>
+  </div>
+  <p>英國藉三條不平等條約侵佔中國領土，香港問題由此產生：</p>
+  <div class="timeline">
+    <div class="tl-item">
+      <span class="tl-time">一八四二年</span>
+      <div class="tl-body">
+        <b>《南京條約》——割讓香港島</b>
+        <p>中國在第一次鴉片戰爭中戰敗，被迫簽訂《南京條約》，香港島因此被英國割佔。</p>
+      </div>
+    </div>
+    <div class="tl-item">
+      <span class="tl-time">一八六零年</span>
+      <div class="tl-body">
+        <b>《北京條約》——割讓九龍半島</b>
+        <p>中國在第二次鴉片戰爭戰敗，被迫簽訂《北京條約》，九龍半島（現今界限街以南的地區）及昂船洲因此被英國割佔。</p>
+      </div>
+    </div>
+    <div class="tl-item">
+      <span class="tl-time">一八九八年</span>
+      <div class="tl-body">
+        <b>《展拓香港界址專條》——租借新界九十九年</b>
+        <p>中日甲午戰爭後，列強加緊在華擴張勢力。英國強迫中國簽署《展拓香港界址專條》，強行租借九龍界限街以北、深圳河以南的地區和附近二百三十五個島嶼，以及包括大鵬灣、深圳灣在內的水域，統稱「新界」，為期九十九年。</p>
+      </div>
+    </div>
+  </div>
+
+  <h3 class="sub">中國對香港問題的立場</h3>
+  <div class="cards">
+    <div class="card">
+      <h4>中英之間的三條條約</h4>
+      <ul>
+        <li>是中國<strong>不承認的不平等條約</strong></li>
+        <li>英方以武力迫使清政府簽約，簽約雙方地位不平等</li>
+        <li>條約內容侵犯中國的主權獨立和領土完整</li>
+        <li>只有英方從中得益，中國未有任何補償</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h4>香港的地位</h4>
+      <ul>
+        <li>香港<strong>自古以來是中國的領土</strong></li>
+        <li>香港已從聯合國殖民地名單中除名</li>
+        <li>因此香港<strong>不具有殖民地的地位</strong></li>
+      </ul>
+    </div>
+    <div class="card">
+      <h4>如何解決香港問題</h4>
+      <ul>
+        <li>屬於<strong>中國主權範圍內</strong>的問題</li>
+        <li>聯合國處理殖民地的方法<strong>不適用</strong>於解決香港問題</li>
+        <li>中國會在條件成熟時以<strong>談判方式</strong>解決，未解決前暫時維持現況</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3 class="sub">三・中國恢復對香港行使主權的歷程</h3>
+  <div class="timeline">
+    <div class="tl-item">
+      <span class="tl-time">一九七零年代末至一九八零年代初</span>
+      <div class="tl-body">
+        <b>鄧小平提出「一國兩制」構想</b>
+        <p>「一國兩制」是指在<strong>一個中國</strong>的前提下，國家堅持社會主義制度，香港、澳門和台灣保持原有的資本主義制度不變。</p>
+      </div>
+    </div>
+    <div class="tl-item">
+      <span class="tl-time">一九八二年九月</span>
+      <div class="tl-body">
+        <b>中英談判揭開序幕</b>
+        <ul>
+          <li>新界租期於一九九七年屆滿，香港問題急需解決。</li>
+          <li>時任英國首相戴卓爾夫人訪華，中英雙方展開正式談判。</li>
+          <li>英國曾提出「主權換治權」方案；中國堅持「香港的主權屬於中國、<strong>主權治權不可分割</strong>」的原則立場。</li>
+        </ul>
+      </div>
+    </div>
+    <div class="tl-item">
+      <span class="tl-time">一九八二年十二月</span>
+      <div class="tl-body">
+        <b>《憲法》第三十一條</b>
+        <p>全國人民代表大會通過在《憲法》增寫第三十一條，規定「國家在必要時得設立特別行政區，在特別行政區內實行的制度按照具體情況由全國人民代表大會以法律規定」，使「一國兩制」獲《憲法》確認。</p>
+      </div>
+    </div>
+    <div class="tl-item">
+      <span class="tl-time">一九八四年十二月十九日</span>
+      <div class="tl-body">
+        <b>簽訂《中英聯合聲明》</b>
+        <ul>
+          <li>中國聲明會在一九九七年七月一日對香港<strong>恢復行使主權</strong>，英國聲明會於同日將香港交還中國。</li>
+          <li>中國同時提出「一國兩制」是對香港的基本方針政策。</li>
+          <li>香港特別行政區<strong>直轄於中國中央人民政府</strong>，除外交和國防事務屬中央政府管理外，享有高度自治權，包括行政管理權、立法權、獨立的司法權及終審權。</li>
+          <li>香港現行的社會、經濟制度不變；生活方式不變。</li>
+        </ul>
+      </div>
+    </div>
+    <div class="tl-item">
+      <span class="tl-time">一九八五年</span>
+      <div class="tl-body">
+        <b>開始起草《基本法》</b>
+        <p>中國開始《基本法》的起草工作，並在香港先後進行<strong>兩次公眾諮詢</strong>，收集香港市民的意見。</p>
+      </div>
+    </div>
+    <div class="tl-item">
+      <span class="tl-time">一九九零年四月四日</span>
+      <div class="tl-body">
+        <b>《基本法》獲通過</b>
+        <p>全國人民代表大會通過《中華人民共和國香港特別行政區基本法》，規定在香港特別行政區實行的制度，使「一國兩制」的方針具體化，並與《憲法》共同構成香港特區的憲制基礎。</p>
+      </div>
+    </div>
+    <div class="tl-item">
+      <span class="tl-time">一九九七年七月一日</span>
+      <div class="tl-body">
+        <b>香港回歸</b>
+        <p>中國恢復對香港行使主權，香港特別行政區宣告成立，《基本法》生效，正式實踐「一國兩制」的方針。</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="keybox">
+    <span class="kb-title">附件・《基本法》的主要內容</span>
+    <ul style="padding-left:1.4rem">
+      <li>規定了香港特別行政區實行的制度，以保障「一國兩制」方針的實施。</li>
+      <li>明確了中央和香港特別行政區的憲制關係，規定了香港特別行政區的法律地位。</li>
+      <li>規定了中央管治香港特別行政區的憲制權力。</li>
+      <li>明確香港特別行政區是中華人民共和國的一個享有高度自治權的地方行政區域，直轄於中央人民政府。</li>
+      <li>保障了香港居民的基本權利與自由，也確定了香港居民的義務。</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ================= 第二步 ================= -->
+<section id="step2">
+  <div class="step-head">
+    <span class="badge">學習重點二</span>
+    <h2 class="step-title" style="border-left:none;padding-left:0;margin:0">國家與香港特別行政區的憲制關係</h2>
+  </div>
+  <div class="lead">
+    這一課解答三個問題：<strong>《憲法》與《基本法》誰高誰低？</strong>
+    <strong>中央對特區擁有甚麼權力？</strong>
+    <strong>特區獲授予甚麼自治權力？</strong>
+  </div>
+
+  <h3 class="sub">一・《憲法》、《基本法》與「一國兩制」</h3>
+  <div class="cards">
+    <div class="card">
+      <h4>《憲法》</h4>
+      <ul>
+        <li>具有<strong>最高的法律地位</strong>，是其他法律的立法依據。</li>
+        <li>適用於包括香港和澳門特區在內的<strong>全國範圍</strong>。</li>
+        <li>規定了國家的根本制度和根本任務。</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h4>《基本法》</h4>
+      <ul>
+        <li>是根據《憲法》制定的<strong>授權法</strong>，地位低於《憲法》。</li>
+        <li>是香港特區的憲制性法律，在特區內擁有<strong>最高的法律地位和法律效力</strong>。</li>
+        <li>規定特區實行的制度，以法律形式規定中央對特區行使的管治權力和特區獲授權享有的高度自治權。</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h4>「一國兩制」</h4>
+      <ul>
+        <li>香港特區是中國<strong>不可分離的一部分</strong>。</li>
+        <li>在「一國」的原則下，國家主體實行社會主義制度，香港特區實行資本主義制度。</li>
+      </ul>
+    </div>
+  </div>
+  <div class="keybox">
+    <span class="kb-title">記憶口訣</span>
+    <p>《憲法》是全國的「母法」，地位最高；《基本法》依《憲法》而生、為特區「量身訂造」，在特區內最高，但整體地位低於《憲法》——<strong>「憲高於基，基管特區」</strong>。</p>
+  </div>
+
+  <h3 class="sub">二・「一國兩制」下中央與香港特區的憲制關係</h3>
+  <div class="cards">
+    <div class="card">
+      <h4>香港是國家不可分離的部分，主權屬於中國</h4>
+      <ul>
+        <li>《基本法》第一條和第十二條顯示，香港的主權屬於中國。</li>
+        <li>香港特區是直轄於中央人民政府的<strong>地方行政區域</strong>。</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h4>中央對香港行使全面管治權</h4>
+      <ul>
+        <li>中國實行<strong>單一制</strong>，中央對香港特區有全面管治權。</li>
+        <li>香港特區要服從中央的領導，並接受中央的監督。</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h4>中央授權香港實行高度自治</h4>
+      <ul>
+        <li>根據《基本法》第二條和第二十條，全國人民代表大會授權香港特區實行高度自治，享有<strong>立法權、行政管理權、獨立的司法權和終審權</strong>，以及其他獲授予的權力。</li>
+        <li>《基本法》未有明確授予香港特區的權力，歸屬於中央——香港特區<strong>沒有剩餘權力</strong>。</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3 class="sub">三・中央對香港特區直接行使的權力</h3>
+  <div class="cards">
+    <div class="card">
+      <h4>決定設立香港特區及其制度的權力</h4>
+      <ul><li>全國人民代表大會根據《憲法》決定設立香港特區，並制定《基本法》，以規定特區實行的制度。</li></ul>
+    </div>
+    <div class="card">
+      <h4>組建特區政府的權力</h4>
+      <ul><li>中央擁有組建特區政府和任命特區主要官員的權力。</li></ul>
+    </div>
+    <div class="card">
+      <h4>《基本法》的解釋權及修改權</h4>
+      <ul>
+        <li>《基本法》的<strong>解釋權</strong>屬於全國人大常委會。</li>
+        <li>《基本法》的<strong>修改權</strong>屬於全國人民代表大會；修改的提案權則屬於全國人大常委會、國務院和香港特區。</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h4>外交和防務權</h4>
+      <ul><li>中央人民政府負責管理香港特區的<strong>外交事務和防務</strong>。</li></ul>
+    </div>
+    <div class="card">
+      <h4>重大事項決定權</h4>
+      <ul>
+        <li>全國人大常委會擁有宣布戰爭或香港特區進入緊急狀態的權力，中央人民政府發布命令將有關全國性法律在香港特區實施。</li>
+        <li>全國人大常委會可對列於《基本法》附件三的法律作出增減，有權決定全國性法律在香港特區的實施。</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h4>對特區的監督權</h4>
+      <ul>
+        <li>中央與香港特區是<strong>授權和被授權</strong>的關係。</li>
+        <li>中央作為授權者，對香港特區享有的高度自治具有監督權力。</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3 class="sub">四・香港特區獲中央授予的權力</h3>
+  <div class="cards">
+    <div class="card">
+      <h4>高度自治權</h4>
+      <ul>
+        <li><strong>行政管理權</strong>：依照《基本法》自行處理特區的行政事務，制定相關政策。</li>
+        <li><strong>立法權</strong>：立法會依照法定程序，制定特區高度自治範圍內適用的法律。</li>
+        <li><strong>獨立的司法權和終審權</strong>：由各級法院獨立審判特區內的案件；全國人大常委會授權香港特區法院在審理案件時可解釋《基本法》的條款。</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h4>實行不同於內地社會制度和生活方式的權利</h4>
+      <ul>
+        <li>《基本法》列明香港特區可享有「<strong>港人治港</strong>」、依法保護私有財產、保持財政獨立等權利，體現「一國兩制」。</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h4>自行處理有關對外事務的權力</h4>
+      <ul>
+        <li>以中國代表團成員的身份，參與<strong>以國家為單位</strong>的國際組織。</li>
+        <li>以「<strong>中國香港</strong>」的名義參加不以國家為單位的國際組織會議、簽訂協議等。</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h4>中央授予的其他權力</h4>
+      <ul>
+        <li>根據《基本法》，可享有全國人民代表大會及其常務委員會和中央人民政府授予的其他權力。</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 第三步 ================= -->
+<section id="step3">
+  <div class="step-head">
+    <span class="badge">學習重點三</span>
+    <h2 class="step-title" style="border-left:none;padding-left:0;margin:0">香港特別行政區對國家安全的維護</h2>
+  </div>
+  <div class="lead">
+    這一課解答三個問題：<strong>甚麼是國家安全？</strong>（四個構成元素與法定定義）
+    <strong>「總體國家安全觀」是甚麼？</strong>（五個統籌、五大要素、二十個領域）
+    <strong>香港如何維護國家安全？</strong>（《香港國安法》的制定、機構與意義）。
+  </div>
+
+  <h3 class="sub">一・國家安全概述</h3>
+  <p>國家安全可理解為維護國家<strong>四個基本構成元素</strong>的安全：</p>
+  <div class="chipwall">
+    <span class="chip">人民</span>
+    <span class="chip">領土</span>
+    <span class="chip">主權</span>
+    <span class="chip">政權</span>
+  </div>
+  <div class="keybox">
+    <span class="kb-title">法定定義・《中華人民共和國國家安全法》第二條</span>
+    <p>國家安全是指國家政權、主權、統一和領土完整、人民福祉、經濟社會可持續發展等重大利益<strong>相對處於沒有危險和不受內外威脅的狀態</strong>，以及<strong>保障持續安全狀態的能力</strong>。</p>
+  </div>
+  <div class="cards">
+    <div class="card">
+      <h4>各國皆有國安法律</h4>
+      <ul><li>多國皆訂立國家安全法律，對顛覆國家政權行為、恐怖主義活動、間諜活動等作出懲處。</li></ul>
+    </div>
+    <div class="card">
+      <h4>發展與安全並重</h4>
+      <ul><li>中國以發展促安全，以安全保發展；每個中國公民都有維護國家安全的責任。</li></ul>
+    </div>
+    <div class="card">
+      <h4>沒有絕對的安全</h4>
+      <ul><li>現實世界沒有絕對的國家安全，來自國外、國內及大自然的風險因素常在，必須時刻保持警惕。</li></ul>
+    </div>
+  </div>
+
+  <h3 class="sub">二・總體國家安全觀</h3>
+  <p>「總體國家安全觀」是<strong>國家主席習近平</strong>提出的重大戰略思想，強調以宏觀的、整體的角度，全盤理解、實踐和推動國家的整體安全。全國人大常委會在二零一五年通過《中華人民共和國國家安全法》，以法律形式確立了「總體國家安全」的指導地位。</p>
+
+  <div class="keybox">
+    <span class="kb-title">五個重點統籌任務</span>
+    <div class="chipwall" style="margin:.6rem 0 0">
+      <span class="chip">統籌外部安全和內部安全</span>
+      <span class="chip">統籌國土安全和國民安全</span>
+      <span class="chip">統籌傳統安全和非傳統安全</span>
+      <span class="chip">統籌自身安全和共同安全</span>
+      <span class="chip">統籌維護和塑造國家安全</span>
+    </div>
+  </div>
+
+  <div class="keybox">
+    <span class="kb-title">五大要素</span>
+    <ul style="padding-left:1.4rem">
+      <li>以<strong>人民安全</strong>為宗旨</li>
+      <li>以<strong>政治安全</strong>為根本</li>
+      <li>以<strong>經濟安全</strong>為基礎</li>
+      <li>以<strong>軍事、科技、文化、社會安全</strong>為保障</li>
+      <li>以<strong>促進國際安全</strong>為依託</li>
+    </ul>
+  </div>
+
+  <p><strong>二十個重點領域：</strong></p>
+  <div class="chipwall">
+    <span class="chip">政治安全</span><span class="chip">國土安全</span><span class="chip">軍事安全</span>
+    <span class="chip">經濟安全</span><span class="chip">金融安全</span><span class="chip">文化安全</span>
+    <span class="chip">社會安全</span><span class="chip">科技安全</span><span class="chip">網絡安全</span>
+    <span class="chip">糧食安全</span><span class="chip">生態安全</span><span class="chip">資源安全</span>
+    <span class="chip">核安全</span><span class="chip">海外利益安全</span><span class="chip">太空安全</span>
+    <span class="chip">深海安全</span><span class="chip">極地安全</span><span class="chip">生物安全</span>
+    <span class="chip">人工智能安全</span><span class="chip">數據安全</span>
+  </div>
+
+  <h3 class="sub">三・香港如何履行維護國家安全的責任</h3>
+  <div class="timeline">
+    <div class="tl-item">
+      <span class="tl-time">背景・漏洞與危機</span>
+      <div class="tl-body">
+        <ul>
+          <li>香港特區<strong>未根據《基本法》第二十三條自行立法</strong>禁止危害國家安全的行為。</li>
+          <li>二零一九年的「修例風波」引發一連串嚴重暴力事件；反對勢力挑戰中央和特區政府的政權，並請求境外勢力干預香港事務、制裁香港等。</li>
+          <li>外部勢力介入香港事務變本加厲，公然美化激進分子的違法行為，危害國家安全及破壞「一國兩制」。</li>
+          <li>因此<strong>中央從國家層面制定維護國家安全的法律，以堵塞漏洞</strong>。</li>
+        </ul>
+      </div>
+    </div>
+    <div class="tl-item">
+      <span class="tl-time">法理依據</span>
+      <div class="tl-body">
+        <p>《香港國安法》是根據《中華人民共和國憲法》、《基本法》和《全國人民代表大會關於建立健全香港特別行政區維護國家安全的法律制度和執行機制的決定》而制定的。</p>
+      </div>
+    </div>
+    <div class="tl-item">
+      <span class="tl-time">二零二零年六月三十日</span>
+      <div class="tl-body">
+        <p>香港特別行政區制定並通過《香港國安法》，並將該法列入《基本法》附件三。<strong>同日晚上十一時起</strong>，《香港國安法》在香港特區刊憲生效。</p>
+        <p>實施《香港國安法》的目的是<strong>防範、制止和懲治</strong>危害國家安全的犯罪行為，保持香港特區的繁榮穩定，以及保障居民的合法權益。</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="table-wrap">
+    <table>
+      <caption>維護國家安全的四大機構</caption>
+      <thead>
+        <tr><th>維護國家安全的機構</th><th>由誰設立</th><th>主要職責</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>香港特別行政區維護國家安全委員會（簡稱國安委）</td>
+          <td>由香港特別行政區按《香港國安法》設立</td>
+          <td>負責本港的維護國家安全事務，承擔維護國家安全的主要責任，並接受中央人民政府的監督和問責</td>
+        </tr>
+        <tr>
+          <td>中央人民政府駐香港特別行政區維護國家安全公署（簡稱駐港國安公署）</td>
+          <td>由中央人民政府在香港特區設立</td>
+          <td>依法履行維護國家安全職責，例如監督、指導、協調、支持香港特區履行維護國安的職責；按需要依法辦理危害國安的罪行等</td>
+        </tr>
+        <tr>
+          <td>警務處維護國家安全部門</td>
+          <td>由香港特別行政區的警務處設立</td>
+          <td>負責維護國家安全事務的調查工作</td>
+        </tr>
+        <tr>
+          <td>律政司維護國家安全檢控部門</td>
+          <td>由香港特別行政區的律政司成立</td>
+          <td>負責危害國家安全犯罪案件的檢控工作和相關法律事務</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="keybox">
+    <span class="kb-title">《香港國安法》第三章・四類罪行</span>
+    <div class="chipwall" style="margin:.6rem 0 0">
+      <span class="chip">分裂國家罪</span>
+      <span class="chip">顛覆國家政權罪</span>
+      <span class="chip">恐怖活動罪</span>
+      <span class="chip">勾結外國或者境外勢力危害國家安全罪</span>
+    </div>
+    <p style="margin-top:.6rem">該章明確規定了這四類犯罪行為的具體構成和相應的刑罰責任。</p>
+  </div>
+
+  <div class="card" style="margin:1rem 0">
+    <h4>國家安全教育</h4>
+    <ul>
+      <li>特區政府應通過<strong>學校、社會團體、媒體、網絡</strong>等開展國家安全教育，提高香港居民的國家安全意識和守法意識。</li>
+      <li>每年<strong>四月十五日</strong>是「全民國家安全教育日」，特區政府會透過各式活動推廣國安教育。</li>
+    </ul>
+  </div>
+
+  <div class="keybox">
+    <span class="kb-title">《香港國安法》的規定重點</span>
+    <ul style="padding-left:1.4rem">
+      <li>規定中央人民政府對有關國家安全事務的根本責任和香港維護國家安全的憲制責任</li>
+      <li>規定香港維護國家安全應當遵守的重要法治原則</li>
+      <li>規定香港建立健全維護國家安全的相關機構及其責任</li>
+      <li>規定防範、制止和懲治危害國家安全的罪行和處罰</li>
+      <li>規定案件管轄、法律適用和程序</li>
+      <li>規定中央駐港維護國家安全的機構設置及其職權範圍</li>
+    </ul>
+  </div>
+
+  <h3 class="sub">四・實施《香港國安法》對香港的重要性</h3>
+  <div class="cards">
+    <div class="card">
+      <h4>完善發展「一國兩制」制度</h4>
+      <ul>
+        <li>「一國兩制」以國家安全為前提；維護國家安全，就能完善發展「一國兩制」。</li>
+        <li>中央<strong>單獨為香港制定《香港國安法》</strong>，而非把其他現行的全國性法律列入《基本法》附件三在港實施，可見堅持了「一國兩制」的原則。</li>
+        <li>中央下放執行權力，讓香港管轄絕大多數危害國安的犯罪案件，駐港國安公署只在特定情況下對極少數案件行使管轄權。</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h4>完善香港的國家安全法律體系</h4>
+      <ul>
+        <li>彌補香港在維護國家安全上的漏洞。</li>
+        <li>明確指出國家安全事務屬<strong>中央事權</strong>，香港維護國家安全的主要權力和責任由中央主導。</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h4>平衡法治與人權</h4>
+      <ul>
+        <li>法治是保障人權的前提條件，保障人權是制定法律的目的，兩者相輔相成。</li>
+        <li>堅持法治原則：<strong>罪刑法定、無罪推定、保障訴訟參與人訴訟權利、一事不再審、法不溯及既往</strong>等。</li>
+        <li>依法保護居民根據《基本法》和《公民權利和政治權利國際公約》、《經濟、社會及文化權利的國際公約》適用於香港的有關規定享有的權利和自由。</li>
+        <li>打擊極少數人的危害國安犯罪行為，恢復社會秩序，令絕大多數居民的基本權利和自由得到保障。</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h4>維護香港長期繁榮穩定</h4>
+      <ul>
+        <li>不影響營商環境和商業活動，反而恢復居民和投資者的信心，捍衛中國國際金融中心和經濟中心的地位。</li>
+        <li>不影響出入境自由、信仰自由、文學藝術創作自由等《基本法》保障的自由。</li>
+        <li>「勾結外國或境外勢力危害國家安全罪」只針對特定犯罪行為，不會影響個人、團體或企業與外國或境外的正常交往活動。</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 第四步 ================= -->
+<section id="step4">
+  <div class="step-head">
+    <span class="badge">學習重點四</span>
+    <h2 class="step-title" style="border-left:none;padding-left:0;margin:0">香港特別行政區的政治體制</h2>
+  </div>
+  <div class="lead">
+    這一課解答三個問題：<strong>特區權力怎樣分佈？</strong>（行政主導）
+    <strong>行政、立法、司法各做甚麼？</strong>（三權分工與制衡）
+    <strong>行政長官與立法會議員怎樣產生？</strong>（選舉制度與愛國者治港）。
+  </div>
+
+  <h3 class="sub">一・香港政治體制的特點</h3>
+  <div class="cards">
+    <div class="card">
+      <h4>以行政長官為首的行政主導制度</h4>
+      <ul>
+        <li>行政長官有<strong>「雙首長」</strong>地位：既是香港特別行政區的首長，也是行政機關的首長。</li>
+        <li>行政長官有<strong>「雙重負責」</strong>職能：同時對中央人民政府和香港特別行政區負責。</li>
+        <li>行政長官在香港的政治體制中處於<strong>核心地位</strong>。</li>
+        <li>由行政長官領導的行政機關，在制定公共政策、立法議程和社會運作上處於主動和主導的地位。</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h4>行政、立法及司法機關各施其職，相輔相成</h4>
+      <ul>
+        <li>行政管理權、立法權、獨立的司法權和終審權，分別由行政機關、立法機關和司法機關依法行使。</li>
+        <li>行政機關與立法機關<strong>相互配合和制衡</strong>。</li>
+        <li>司法機關<strong>獨立運作</strong>。</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3 class="sub">二・行政長官及其領導下的行政機關</h3>
+  <div class="flow">
+    <div class="flow-item">
+      <h4>行政長官（領導核心）</h4>
+      <ul style="padding-left:1.4rem">
+        <li>是香港特區和特區政府的<strong>首長</strong>。</li>
+        <li>職權包括：決定政府決策、決定人事任免、執行法律、執行中央指令和處理中央授權事務等。</li>
+        <li>通過<strong>選舉或協商</strong>產生後，由<strong>中央政府任命</strong>。</li>
+        <li>任期為<strong>五年</strong>，可連任一次。</li>
+      </ul>
+    </div>
+    <div class="flow-item">
+      <h4>行政會議（協助決策）</h4>
+      <ul style="padding-left:1.4rem">
+        <li>是協助行政長官決策的機構。</li>
+        <li>成員由行政長官委任，包括政府主要官員、立法會議員和社會人士。</li>
+      </ul>
+    </div>
+    <div class="flow-item">
+      <h4>行政機關（特區政府）</h4>
+      <ul style="padding-left:1.4rem">
+        <li>由政務司、財政司、律政司、各決策局及部門組成。</li>
+        <li>職權包括：負責制定政策和提出法案、執行相關的政策和法律、編制及提出財政預算、直接為市民提供服務等。</li>
+        <li>司長、決策局局長及其屬下的副局長和政治助理，均屬<strong>政治委任官員</strong>，有別於屬公務員編制的其他官員。</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3 class="sub">三・立法機關</h3>
+  <div class="cards">
+    <div class="card">
+      <h4>立法會的職權</h4>
+      <ul>
+        <li>制定法律</li>
+        <li>審核及批准公共開支</li>
+        <li>監察政府工作</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h4>產生辦法與任期</h4>
+      <ul>
+        <li>立法會由<strong>選舉</strong>產生，產生辦法根據香港的實際情況和循序漸進的原則而規定，最終達致<strong>全部議員由普選產生</strong>的目標。</li>
+        <li>立法會每屆任期<strong>四年</strong>。</li>
+        <li>議員須由<strong>香港永久性居民</strong>出任。</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h4>第七屆立法會的組成（共九十席）</h4>
+      <ul>
+        <li><strong>選舉委員會界別選舉</strong>：由選舉委員會委員選出四十名議員。</li>
+        <li><strong>功能界別選舉</strong>：由二十八個界別組成，合資格的個人或團體選民選出三十名議員。</li>
+        <li><strong>分區直接選舉</strong>：全港分為十個地方選區，由該區的登記選民各選出兩位議員，合共二十位議員。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="table-wrap">
+    <table>
+      <caption>出任立法會議員的資格（✓ 可出任；！可出任但不超過全體議員兩成；× 不可出任）</caption>
+      <thead>
+        <tr>
+          <th>身份</th>
+          <th>在外國沒有居留權的香港居民</th>
+          <th>非中國籍人士（即擁有外國國籍）</th>
+          <th>在外國有居留權的人士</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>香港永久性居民</td>
+          <td class="ok">✓ 可出任議員</td>
+          <td class="half">！可出任議員，但所佔比例不得超過全體議員的兩成</td>
+          <td class="half">！可出任議員，但所佔比例不得超過全體議員的兩成</td>
+        </tr>
+        <tr>
+          <td>香港非永久性居民</td>
+          <td class="no">× 不可出任議員</td>
+          <td class="no">× 不可出任議員</td>
+          <td class="no">× 不可出任議員</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="keybox">
+    <span class="kb-title">為貫徹「行政主導」，《基本法》對立法會的約制</span>
+    <div class="cards" style="margin-top:.8rem">
+      <div class="card">
+        <h4>政府提出的法案</h4>
+        <ul>
+          <li>採用<strong>分組點票制度</strong>：須分別取得選舉委員會界別，以及功能界別和地區直選議員，兩組出席會議議員各過半數的支持，方可通過。</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h4>議員提出的私人法案</h4>
+        <ul>
+          <li>不能涉及<strong>公共開支、社會體制及政府運作</strong>。</li>
+          <li>若涉及政府政策，提出前必須得到<strong>行政長官書面同意</strong>。</li>
+          <li>採用<strong>簡單多數制</strong>：得到出席會議議員多於一半的支持，即可通過。</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h4>法案的最後一關</h4>
+        <ul>
+          <li>所有立法會通過的法案，必須獲得<strong>行政長官簽署公布</strong>，才能正式生效。</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <h3 class="sub">四・司法機關</h3>
+  <div class="cards">
+    <div class="card">
+      <h4>審判權</h4>
+      <ul>
+        <li>各級法院是香港特區的司法機關，負責行使審判權，即聆訊一切檢控案件和民事訴訟。</li>
+        <li><strong>終審法院</strong>是香港特區司法制度內的最高上訴法院，行使終審權。</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h4>司法獨立</h4>
+      <ul>
+        <li>《基本法》保障法院獨立進行審判，<strong>不受任何干涉</strong>。</li>
+        <li>司法人員履行審判職責的行為亦<strong>不受法律追究</strong>。</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h4>法院體系與法官任命</h4>
+      <ul>
+        <li>由<strong>終審法院、高等法院、區域法院、裁判法院</strong>等各級法院組成。</li>
+        <li>終審法院首席法官是司法機關的首長。</li>
+        <li>法官由行政長官根據<strong>獨立委員會的推薦</strong>作出任命。</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3 class="sub">五・行政長官和立法會的產生方式</h3>
+  <div class="keybox">
+    <span class="kb-title">愛國者治港</span>
+    <ul style="padding-left:1.4rem">
+      <li>以<strong>愛國者為主體</strong>的港人來治理香港。</li>
+      <li>愛國者的標準：<strong>尊重自己的民族</strong>，誠心誠意擁護祖國恢復行使對香港的主權，不損害香港的繁榮和穩定。</li>
+    </ul>
+  </div>
+  <div class="flow">
+    <div class="flow-item">
+      <h4>候選人資格審查委員會（第一道關卡）</h4>
+      <ul style="padding-left:1.4rem">
+        <li>負責審查和確認選舉委員會委員、行政長官和立法會選舉的候選人資格。</li>
+        <li>香港特區維護國家安全委員會判斷候選人是否擁護《基本法》和效忠香港特區，就不符合資格的個案向資審會發出審查意見書。</li>
+        <li>經審查<strong>裁定符合資格</strong>者，方可參選。</li>
+      </ul>
+    </div>
+    <div class="flow-item">
+      <h4>選舉委員會（提名與選出）</h4>
+      <ul style="padding-left:1.4rem">
+        <li>由<strong>五個界別</strong>組成，每個界別三百人，合共<strong>一千五百名委員</strong>。</li>
+        <li>負責提名行政長官和立法會議員候選人，以及選出行政長官與立法會部分議員。</li>
+      </ul>
+    </div>
+    <div class="flow-item">
+      <h4>行政長官選舉</h4>
+      <ul style="padding-left:1.4rem">
+        <li>候選人須取得<strong>不少於一百八十八名</strong>選委的聯合提名。</li>
+        <li>並須取得<strong>每個界別不少於十五名</strong>選委的提名。</li>
+        <li>當選人須獲得<strong>全體委員過半數</strong>的支持。</li>
+      </ul>
+    </div>
+    <div class="flow-item">
+      <h4>立法會選舉（候選人須取得各界別二至四名選委的提名）</h4>
+      <ul style="padding-left:1.4rem">
+        <li><strong>選舉委員會界別選舉</strong>：選出四十名議員。</li>
+        <li><strong>功能界別選舉</strong>：二十八個界別選出三十名議員。</li>
+        <li><strong>分區直接選舉</strong>：十個地方選區選出二十名議員。</li>
+        <li>三種選舉合共產生<strong>九十名</strong>立法會議員。</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 互動小測驗 ================= -->
+<section id="quiz">
+  <div class="step-head">
+    <span class="badge">鞏固所學</span>
+  </div>
+  <h2 class="step-title">互動小測驗</h2>
+  <div class="lead">完成四步學習後，試做以下三十題，分三組進行、每組十題。每核對一組答案，旁邊便會出現「下一組十題」按鈕，開啟另一組完全不同的題目；三組全部完成後，可查看總成績。</div>
+
+  <div class="quiz">
+    <div class="group-title">第一組・題一至題十</div>
+    <div class="quiz-group" id="quiz-group-1">
+    <div class="q-block" data-answer="1">
+      <h4><span class="qnum">第一題</span>香港島是根據哪一條條約被英國割佔的？</h4>
+      <div class="opts">
+        <label><input type="radio" name="q1" value="0">《北京條約》</label>
+        <label><input type="radio" name="q1" value="1">《南京條約》</label>
+        <label><input type="radio" name="q1" value="0">《展拓香港界址專條》</label>
+        <label><input type="radio" name="q1" value="0">《中英聯合聲明》</label>
+      </div>
+      <div class="explain">一八四二年，中國在第一次鴉片戰爭中戰敗，被迫簽訂《南京條約》，香港島被英國割佔。</div>
+    </div>
+
+    <div class="q-block" data-answer="1">
+      <h4><span class="qnum">第二題</span>新界是根據一八九八年的條約被英國租借，租期為多少年？</h4>
+      <div class="opts">
+        <label><input type="radio" name="q2" value="0">五十年</label>
+        <label><input type="radio" name="q2" value="1">九十九年</label>
+        <label><input type="radio" name="q2" value="0">一百年</label>
+        <label><input type="radio" name="q2" value="0">一百五十年</label>
+      </div>
+      <div class="explain">《展拓香港界址專條》強行租借新界九十九年，租期於一九九七年屆滿。</div>
+    </div>
+
+    <div class="q-block" data-answer="1">
+      <h4><span class="qnum">第三題</span>「一國兩制」的構想是由哪一位國家領導人提出的？</h4>
+      <div class="opts">
+        <label><input type="radio" name="q3" value="0">毛澤東</label>
+        <label><input type="radio" name="q3" value="0">周恩來</label>
+        <label><input type="radio" name="q3" value="1">鄧小平</label>
+        <label><input type="radio" name="q3" value="0">習近平</label>
+      </div>
+      <div class="explain">一九七零年代末至一九八零年代初，鄧小平提出「一國兩制」構想解決香港問題。</div>
+    </div>
+
+    <div class="q-block" data-answer="1">
+      <h4><span class="qnum">第四題</span>《基本法》的法律地位是怎樣的？</h4>
+      <div class="opts">
+        <label><input type="radio" name="q4" value="0">地位高於《憲法》</label>
+        <label><input type="radio" name="q4" value="1">地位低於《憲法》，但在特區內擁有最高的法律效力</label>
+        <label><input type="radio" name="q4" value="0">與《憲法》地位相同</label>
+        <label><input type="radio" name="q4" value="0">只是一般法律，沒有任何特殊地位</label>
+      </div>
+      <div class="explain">《基本法》是根據《憲法》制定的授權法，地位低於《憲法》，但它是特區的憲制性法律，在特區內擁有最高法律地位和法律效力。</div>
+    </div>
+
+    <div class="q-block" data-answer="1">
+      <h4><span class="qnum">第五題</span>《基本法》的解釋權屬於哪一個機構？</h4>
+      <div class="opts">
+        <label><input type="radio" name="q5" value="0">香港特區法院</label>
+        <label><input type="radio" name="q5" value="1">全國人大常委會</label>
+        <label><input type="radio" name="q5" value="0">國務院</label>
+        <label><input type="radio" name="q5" value="0">行政長官</label>
+      </div>
+      <div class="explain">《基本法》的解釋權屬於全國人大常委會；修改權屬於全國人民代表大會。</div>
+    </div>
+
+    <div class="q-block" data-answer="1">
+      <h4><span class="qnum">第六題</span>《香港國安法》於何時在香港特區刊憲生效？</h4>
+      <div class="opts">
+        <label><input type="radio" name="q6" value="0">二零一九年六月三十日</label>
+        <label><input type="radio" name="q6" value="0">二零二零年七月一日</label>
+        <label><input type="radio" name="q6" value="1">二零二零年六月三十日</label>
+        <label><input type="radio" name="q6" value="0">二零二一年六月三十日</label>
+      </div>
+      <div class="explain">二零二零年六月三十日，《香港國安法》列入《基本法》附件三，同日晚上十一時起刊憲生效。</div>
+    </div>
+
+    <div class="q-block" data-answer="1">
+      <h4><span class="qnum">第七題</span>《香港國安法》第三章規定了幾類危害國家安全的罪行？</h4>
+      <div class="opts">
+        <label><input type="radio" name="q7" value="0">兩類</label>
+        <label><input type="radio" name="q7" value="0">三類</label>
+        <label><input type="radio" name="q7" value="0">五類</label>
+        <label><input type="radio" name="q7" value="1">四類</label>
+      </div>
+      <div class="explain">四類罪行：分裂國家罪、顛覆國家政權罪、恐怖活動罪、勾結外國或者境外勢力危害國家安全罪。</div>
+    </div>
+
+    <div class="q-block" data-answer="1">
+      <h4><span class="qnum">第八題</span>第七屆立法會共有多少名議員？</h4>
+      <div class="opts">
+        <label><input type="radio" name="q8" value="0">七十名</label>
+        <label><input type="radio" name="q8" value="0">八十名</label>
+        <label><input type="radio" name="q8" value="1">九十名</label>
+        <label><input type="radio" name="q8" value="0">一百名</label>
+      </div>
+      <div class="explain">第七屆立法會起由九十席組成：選舉委員會界別四十席、功能界別三十席、分區直接選舉二十席。</div>
+    </div>
+
+    <div class="q-block" data-answer="1">
+      <h4><span class="qnum">第九題</span>行政長官的任期為多長？</h4>
+      <div class="opts">
+        <label><input type="radio" name="q9" value="0">四年</label>
+        <label><input type="radio" name="q9" value="1">五年</label>
+        <label><input type="radio" name="q9" value="0">六年</label>
+        <label><input type="radio" name="q9" value="0">七年</label>
+      </div>
+      <div class="explain">行政長官任期為五年，可連任一次。</div>
+    </div>
+
+    <div class="q-block" data-answer="1">
+      <h4><span class="qnum">第十題</span>立法會分區直接選舉把全港分為多少個地方選區？</h4>
+      <div class="opts">
+        <label><input type="radio" name="q10" value="0">五個</label>
+        <label><input type="radio" name="q10" value="1">十個</label>
+        <label><input type="radio" name="q10" value="0">十八個</label>
+        <label><input type="radio" name="q10" value="0">二十個</label>
+      </div>
+      <div class="explain">全港分為十個地方選區，每區由登記選民選出兩位議員，合共二十席。</div>
+    </div>
+
+      <div class="quiz-actions">
+        <button class="btn2 check-btn">核對本組答案</button>
+        <button class="btn2 ghost reset-btn">重新作答</button>
+        <span class="score group-score"></span>
+        <button class="btn2 gold next-btn" data-next="#wrap-2">下一組十題 →</button>
+      </div>
+    </div>
+
+    <div class="group-wrap" id="wrap-2" hidden>
+      <div class="group-title">第二組・題十一至題二十</div>
+      <div class="quiz-group" id="quiz-group-2">
+    <div class="q-block" data-answer="1">
+      <h4><span class="qnum">第十一題</span>確認某地是否屬於某主權國家的原則，不包括以下哪一項？</h4>
+      <div class="opts">
+        <label><input type="radio" name="q11" value="0">血緣關係</label>
+        <label><input type="radio" name="q11" value="1">宗教信仰</label>
+        <label><input type="radio" name="q11" value="0">語言系統</label>
+        <label><input type="radio" name="q11" value="0">文化傳承</label>
+      </div>
+      <div class="explain">確認領土的原則包括血緣關係、語言系統、文化傳承、政府管轄權、駐軍權力和經濟管轄權，宗教信仰不在其中。</div>
+    </div>
+
+    <div class="q-block" data-answer="1">
+      <h4><span class="qnum">第十二題</span>九龍半島（現今界限街以南的地區）及昂船洲是根據哪一條條約被英國割佔的？</h4>
+      <div class="opts">
+        <label><input type="radio" name="q12" value="0">《南京條約》</label>
+        <label><input type="radio" name="q12" value="1">《北京條約》</label>
+        <label><input type="radio" name="q12" value="0">《展拓香港界址專條》</label>
+        <label><input type="radio" name="q12" value="0">《中英聯合聲明》</label>
+      </div>
+      <div class="explain">一八六零年，中國在第二次鴉片戰爭戰敗後簽訂《北京條約》，九龍半島及昂船洲被英國割佔。</div>
+    </div>
+
+    <div class="q-block" data-answer="1">
+      <h4><span class="qnum">第十三題</span>英國曾提出「主權換治權」方案，中國的回應原則是甚麼？</h4>
+      <div class="opts">
+        <label><input type="radio" name="q13" value="0">主權可以商量，治權歸英國</label>
+        <label><input type="radio" name="q13" value="0">治權可以商量，主權歸英國</label>
+        <label><input type="radio" name="q13" value="1">香港的主權屬於中國，主權治權不可分割</label>
+        <label><input type="radio" name="q13" value="0">雙方共管香港五十年</label>
+      </div>
+      <div class="explain">中國堅持「香港的主權屬於中國、主權治權不可分割」的原則立場，拒絕「主權換治權」方案。</div>
+    </div>
+
+    <div class="q-block" data-answer="1">
+      <h4><span class="qnum">第十四題</span>《中英聯合聲明》於哪一年簽訂？</h4>
+      <div class="opts">
+        <label><input type="radio" name="q14" value="0">一九八二年</label>
+        <label><input type="radio" name="q14" value="1">一九八四年</label>
+        <label><input type="radio" name="q14" value="0">一九八五年</label>
+        <label><input type="radio" name="q14" value="0">一九九零年</label>
+      </div>
+      <div class="explain">一九八四年十二月十九日，中英雙方就香港問題達成共識，正式簽訂《中英聯合聲明》。</div>
+    </div>
+
+    <div class="q-block" data-answer="1">
+      <h4><span class="qnum">第十五題</span>《基本法》由哪一個機構制定和通過？</h4>
+      <div class="opts">
+        <label><input type="radio" name="q15" value="1">全國人民代表大會</label>
+        <label><input type="radio" name="q15" value="0">國務院</label>
+        <label><input type="radio" name="q15" value="0">香港特區立法會</label>
+        <label><input type="radio" name="q15" value="0">全國人大常委會</label>
+      </div>
+      <div class="explain">一九九零年四月四日，全國人民代表大會通過《中華人民共和國香港特別行政區基本法》。</div>
+    </div>
+
+    <div class="q-block" data-answer="1">
+      <h4><span class="qnum">第十六題</span>香港特別行政區直轄於哪一個機構？</h4>
+      <div class="opts">
+        <label><input type="radio" name="q16" value="0">全國人民代表大會</label>
+        <label><input type="radio" name="q16" value="1">中央人民政府</label>
+        <label><input type="radio" name="q16" value="0">全國人大常委會</label>
+        <label><input type="radio" name="q16" value="0">廣東省人民政府</label>
+      </div>
+      <div class="explain">香港特區是中華人民共和國的一個享有高度自治權的地方行政區域，直轄於中央人民政府。</div>
+    </div>
+
+    <div class="q-block" data-answer="1">
+      <h4><span class="qnum">第十七題</span>中國實行單一制，中央對香港特區擁有甚麼權力？</h4>
+      <div class="opts">
+        <label><input type="radio" name="q17" value="0">局部管治權</label>
+        <label><input type="radio" name="q17" value="1">全面管治權</label>
+        <label><input type="radio" name="q17" value="0">間接管治權</label>
+        <label><input type="radio" name="q17" value="0">象徵性管治權</label>
+      </div>
+      <div class="explain">中國實行單一制，中央對香港特區有全面管治權，香港特區要服從中央的領導和接受中央的監督。</div>
+    </div>
+
+    <div class="q-block" data-answer="1">
+      <h4><span class="qnum">第十八題</span>「香港特區沒有剩餘權力」是甚麼意思？</h4>
+      <div class="opts">
+        <label><input type="radio" name="q18" value="0">特區所有權力都已用完</label>
+        <label><input type="radio" name="q18" value="1">《基本法》未有明確授予特區的權力，歸屬於中央</label>
+        <label><input type="radio" name="q18" value="0">特區的權力多到用不完</label>
+        <label><input type="radio" name="q18" value="0">特區可以自行增加權力</label>
+      </div>
+      <div class="explain">《基本法》未有明確授予香港特區的權力，歸屬於中央，所以香港特區沒有剩餘權力。</div>
+    </div>
+
+    <div class="q-block" data-answer="1">
+      <h4><span class="qnum">第十九題</span>以下哪一項不屬於中央對香港特區直接行使的權力？</h4>
+      <div class="opts">
+        <label><input type="radio" name="q19" value="0">外交和防務權</label>
+        <label><input type="radio" name="q19" value="0">《基本法》的解釋權</label>
+        <label><input type="radio" name="q19" value="1">制定特區高度自治範圍內的本地法律</label>
+        <label><input type="radio" name="q19" value="0">宣布戰爭或進入緊急狀態的權力</label>
+      </div>
+      <div class="explain">制定特區高度自治範圍內的本地法律，是立法會行使的立法權，屬特區獲授予的權力；其餘三項均屬中央直接行使的權力。</div>
+    </div>
+
+    <div class="q-block" data-answer="1">
+      <h4><span class="qnum">第二十題</span>以下哪一項不是立法會的職權？</h4>
+      <div class="opts">
+        <label><input type="radio" name="q20" value="0">制定法律</label>
+        <label><input type="radio" name="q20" value="0">審核及批准公共開支</label>
+        <label><input type="radio" name="q20" value="0">監察政府工作</label>
+        <label><input type="radio" name="q20" value="1">審判案件</label>
+      </div>
+      <div class="explain">審判權由各級法院行使，不屬於立法會；立法會負責制定法律、審核及批准公共開支和監察政府工作。</div>
+    </div>
+
+      <div class="quiz-actions">
+        <button class="btn2 check-btn">核對本組答案</button>
+        <button class="btn2 ghost reset-btn">重新作答</button>
+        <span class="score group-score"></span>
+        <button class="btn2 gold next-btn" data-next="#wrap-3">下一組十題 →</button>
+      </div>
+      </div>
+    </div>
+
+    <div class="group-wrap" id="wrap-3" hidden>
+      <div class="group-title">第三組・題二十一至題三十</div>
+      <div class="quiz-group" id="quiz-group-3">
+    <div class="q-block" data-answer="1">
+      <h4><span class="qnum">第二十一題</span>國家安全的四個基本構成元素不包括以下哪一項？</h4>
+      <div class="opts">
+        <label><input type="radio" name="q21" value="0">人民</label>
+        <label><input type="radio" name="q21" value="0">領土</label>
+        <label><input type="radio" name="q21" value="0">主權</label>
+        <label><input type="radio" name="q21" value="1">科技</label>
+      </div>
+      <div class="explain">國家安全的四個基本構成元素是人民、領土、主權、政權，科技不在其中。</div>
+    </div>
+
+    <div class="q-block" data-answer="1">
+      <h4><span class="qnum">第二十二題</span>總體國家安全觀的五大要素中，以甚麼為宗旨？</h4>
+      <div class="opts">
+        <label><input type="radio" name="q22" value="0">政治安全</label>
+        <label><input type="radio" name="q22" value="1">人民安全</label>
+        <label><input type="radio" name="q22" value="0">經濟安全</label>
+        <label><input type="radio" name="q22" value="0">軍事安全</label>
+      </div>
+      <div class="explain">以人民安全為宗旨；以政治安全為根本；以經濟安全為基礎；以軍事、科技、文化、社會安全為保障。</div>
+    </div>
+
+    <div class="q-block" data-answer="1">
+      <h4><span class="qnum">第二十三題</span>二零一五年，哪一部法律以法律形式確立了「總體國家安全」的指導地位？</h4>
+      <div class="opts">
+        <label><input type="radio" name="q23" value="0">《中華人民共和國憲法》</label>
+        <label><input type="radio" name="q23" value="1">《中華人民共和國國家安全法》</label>
+        <label><input type="radio" name="q23" value="0">《香港國安法》</label>
+        <label><input type="radio" name="q23" value="0">《基本法》</label>
+      </div>
+      <div class="explain">全國人大常委會在二零一五年通過《中華人民共和國國家安全法》，以法律形式確立了「總體國家安全」的指導地位。</div>
+    </div>
+
+    <div class="q-block" data-answer="1">
+      <h4><span class="qnum">第二十四題</span>駐港國安公署由誰設立？</h4>
+      <div class="opts">
+        <label><input type="radio" name="q24" value="0">香港特區立法會</label>
+        <label><input type="radio" name="q24" value="0">香港特區行政長官</label>
+        <label><input type="radio" name="q24" value="1">中央人民政府</label>
+        <label><input type="radio" name="q24" value="0">聯合國</label>
+      </div>
+      <div class="explain">駐港國安公署由中央人民政府在香港特區設立，依法履行維護國家安全職責。</div>
+    </div>
+
+    <div class="q-block" data-answer="1">
+      <h4><span class="qnum">第二十五題</span>律政司維護國家安全檢控部門的主要職責是甚麼？</h4>
+      <div class="opts">
+        <label><input type="radio" name="q25" value="0">調查工作</label>
+        <label><input type="radio" name="q25" value="1">檢控工作和相關法律事務</label>
+        <label><input type="radio" name="q25" value="0">制定國安法律</label>
+        <label><input type="radio" name="q25" value="0">審理國安案件</label>
+      </div>
+      <div class="explain">律政司國安檢控部門負責危害國安犯罪案件的檢控工作；調查工作則由警務處維護國家安全部門負責。</div>
+    </div>
+
+    <div class="q-block" data-answer="1">
+      <h4><span class="qnum">第二十六題</span>「全民國家安全教育日」是每年的哪一天？</h4>
+      <div class="opts">
+        <label><input type="radio" name="q26" value="0">三月十五日</label>
+        <label><input type="radio" name="q26" value="0">四月五日</label>
+        <label><input type="radio" name="q26" value="1">四月十五日</label>
+        <label><input type="radio" name="q26" value="0">五月十五日</label>
+      </div>
+      <div class="explain">每年四月十五日是「全民國家安全教育日」，特區政府會透過各式活動推廣國安教育。</div>
+    </div>
+
+    <div class="q-block" data-answer="1">
+      <h4><span class="qnum">第二十七題</span>以下哪一項不屬於《香港國安法》規定的四類罪行？</h4>
+      <div class="opts">
+        <label><input type="radio" name="q27" value="0">分裂國家罪</label>
+        <label><input type="radio" name="q27" value="0">顛覆國家政權罪</label>
+        <label><input type="radio" name="q27" value="0">恐怖活動罪</label>
+        <label><input type="radio" name="q27" value="1">貪污罪</label>
+      </div>
+      <div class="explain">四類罪行是分裂國家罪、顛覆國家政權罪、恐怖活動罪、勾結外國或者境外勢力危害國家安全罪。</div>
+    </div>
+
+    <div class="q-block" data-answer="1">
+      <h4><span class="qnum">第二十八題</span>香港特區司法機關的首長是？</h4>
+      <div class="opts">
+        <label><input type="radio" name="q28" value="0">行政長官</label>
+        <label><input type="radio" name="q28" value="0">律政司司長</label>
+        <label><input type="radio" name="q28" value="1">終審法院首席法官</label>
+        <label><input type="radio" name="q28" value="0">高等法院首席法官</label>
+      </div>
+      <div class="explain">司法機關由終審法院、高等法院、區域法院、裁判法院等各級法院組成，終審法院首席法官是司法機關的首長。</div>
+    </div>
+
+    <div class="q-block" data-answer="1">
+      <h4><span class="qnum">第二十九題</span>行政長官候選人須取得多少名選委的聯合提名？</h4>
+      <div class="opts">
+        <label><input type="radio" name="q29" value="0">不少於一百名</label>
+        <label><input type="radio" name="q29" value="0">不少於一百五十名</label>
+        <label><input type="radio" name="q29" value="1">不少於一百八十八名</label>
+        <label><input type="radio" name="q29" value="0">不少於二百名</label>
+      </div>
+      <div class="explain">候選人須取得不少於一百八十八名選委的聯合提名，並須取得每個界別不少於十五名選委的提名。</div>
+    </div>
+
+    <div class="q-block" data-answer="1">
+      <h4><span class="qnum">第三十題</span>以下哪一項不是「愛國者治港」中愛國者的標準？</h4>
+      <div class="opts">
+        <label><input type="radio" name="q30" value="0">尊重自己的民族</label>
+        <label><input type="radio" name="q30" value="0">誠心誠意擁護祖國恢復行使對香港的主權</label>
+        <label><input type="radio" name="q30" value="0">不損害香港的繁榮和穩定</label>
+        <label><input type="radio" name="q30" value="1">擁有高學歷</label>
+      </div>
+      <div class="explain">愛國者的標準是尊重自己的民族、誠心誠意擁護祖國恢復行使對香港的主權、不損害香港的繁榮和穩定。</div>
+    </div>
+
+      <div class="quiz-actions">
+        <button class="btn2 check-btn">核對本組答案</button>
+        <button class="btn2 ghost reset-btn">重新作答</button>
+        <span class="score group-score"></span>
+        <button class="btn2 gold next-btn" data-final="1">查看總成績 →</button>
+      </div>
+      </div>
+    </div>
+
+    <div class="final-panel" id="final-panel" hidden>
+      <h4>三組測驗・總成績</h4>
+      <div class="final-score" id="final-score"></div>
+      <p id="final-text"></p>
+      <p id="final-wrong-note"></p>
+      <button class="btn2 gold" id="goto-wrong-btn">查看錯題本 →</button>
+      <button class="btn2 ghost" id="restart-all-btn">重新開始全部測驗</button>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 錯題本 ================= -->
+<section id="wrongbook">
+  <div class="step-head">
+    <span class="badge">溫故知新</span>
+  </div>
+  <h2 class="step-title">錯題本</h2>
+  <div class="lead">
+    每次按「核對本組答案」後，答錯或漏答的題目會<strong>自動收錄</strong>於此，方便你在完成全部三十題後一次過重溫。
+    若按下某組的「重新作答」，該組的錯題紀錄會同步清除，等待你再次作答。
+  </div>
+  <div class="wrong-summary" id="wrong-summary">累計收錄錯題：0 題</div>
+  <div id="wrong-list">
+    <div class="wrong-empty">尚未收錄任何錯題。完成測驗並核對答案後，答錯或漏答的題目會自動出現在這裡。</div>
+  </div>
+</section>
+
+<!-- ================= 總結 ================= -->
+<section id="summary">
+  <div class="step-head">
+    <span class="badge">學習脈絡</span>
+  </div>
+  <h2 class="step-title">總結：四課如何串連成一個故事</h2>
+  <div class="summary">
+    <div class="sum-card">
+      <h4>第一步・知其過去</h4>
+      <p>三條不平等條約造成香港問題；中國以談判方式，透過「一國兩制」方針與《基本法》，於一九九七年恢復對香港行使主權。</p>
+    </div>
+    <div class="sum-card">
+      <h4>第二步・明其關係</h4>
+      <p>香港是中國不可分離的部分；中央擁有全面管治權，並授權香港高度自治——授權與被授權，是理解憲制關係的關鍵。</p>
+    </div>
+    <div class="sum-card">
+      <h4>第三步・守其安全</h4>
+      <p>在總體國家安全觀指導下，《香港國安法》堵塞漏洞，由中央主導、特區執行，守護「一國兩制」與香港繁榮穩定。</p>
+    </div>
+    <div class="sum-card">
+      <h4>第四步・知其運作</h4>
+      <p>以行政長官為核心的行政主導體制下，行政、立法、司法各施其職；「愛國者治港」保障政權掌握在愛國者手中。</p>
+    </div>
+  </div>
+  <div class="keybox">
+    <span class="kb-title">一句話記住全個主題</span>
+    <p>四課層層遞進，核心都是「一國兩制」——在<strong>「一國」</strong>的前提下，香港實行<strong>「兩制」</strong>，享有高度自治，保持繁榮穩定。</p>
+  </div>
+</section>
+
+<footer>
+  <span class="seal">學習指南</span>
+  <p>本網頁根據四份課堂筆記整理而成，內容僅供學習參考。</p>
+  <p>公民與社會發展科・主題一「一國兩制」下的香港・四課完整學習指南</p>
+</footer>
+
+<a class="to-top" href="#overview" title="返回總覽">↑</a>
+
+<script>
+  // 三組題目：每組獨立核對、重做，核對後顯示「下一組」按鈕
+  const 各組列表 = Array.from(document.querySelectorAll('.quiz-group'));
+  const 各組成績 = {};
+  const 錯題記錄 = {};
+
+  各組列表.forEach(function(組){
+    const 核對按鈕 = 組.querySelector('.check-btn');
+    const 重做按鈕 = 組.querySelector('.reset-btn');
+    const 分數顯示 = 組.querySelector('.group-score');
+    const 下一組按鈕 = 組.querySelector('.next-btn');
+    const 題目列表 = Array.from(組.querySelectorAll('.q-block'));
+
+    function 核對本組答案(){
+      let 答對數 = 0;
+      題目列表.forEach(function(題){
+        const 正確值 = 題.dataset.answer;
+        const 選項們 = 題.querySelectorAll('input[type=radio]');
+        let 已選 = null;
+        選項們.forEach(function(選){
+          if(選.checked){ 已選 = 選; }
+        });
+        題.classList.add('answered');
+        if(已選){
+          if(已選.value === 正確值){
+            答對數 = 答對數 + 1;
+            題.classList.add('right');
+            已選.closest('label').classList.add('correct');
+          } else {
+            題.classList.add('wrong');
+            已選.closest('label').classList.add('chosen-wrong');
+            選項們.forEach(function(選){
+              if(選.value === 正確值){ 選.closest('label').classList.add('correct'); }
+            });
+          }
+        } else {
+          題.classList.add('wrong');
+          選項們.forEach(function(選){
+            if(選.value === 正確值){ 選.closest('label').classList.add('correct'); }
+          });
+        }
+      });
+      各組成績[組.id] = 答對數;
+      // 收錄本組錯題至錯題本
+      const 本組錯題 = [];
+      題目列表.forEach(function(題){
+        const 正確值 = 題.dataset.answer;
+        const 選項們 = 題.querySelectorAll('input[type=radio]');
+        let 已選 = null;
+        選項們.forEach(function(選){ if(選.checked){ 已選 = 選; } });
+        if(!已選 || 已選.value !== 正確值){
+          const 正確標籤 = Array.from(選項們).find(function(選){ return 選.value === 正確值; });
+          本組錯題.push({
+            題號: 題.querySelector('.qnum').textContent,
+            題目: 題.querySelector('h4').textContent.replace(題.querySelector('.qnum').textContent, ''),
+            我的答案: 已選 ? 已選.closest('label').textContent : '（未作答）',
+            正確答案: 正確標籤.closest('label').textContent,
+            解釋: 題.querySelector('.explain').textContent
+          });
+        }
+      });
+      錯題記錄[組.id] = 本組錯題;
+      更新錯題本();
+      分數顯示.style.display = 'inline-block';
+      分數顯示.textContent = '本組答對 ' + 答對數 + ' 題，共十題';
+      核對按鈕.disabled = true;
+      if(下一組按鈕){ 下一組按鈕.classList.add('shown'); }
+    }
+
+    function 重新作答(){
+      題目列表.forEach(function(題){
+        題.classList.remove('answered','right','wrong');
+        題.querySelectorAll('input[type=radio]').forEach(function(選){
+          選.checked = false;
+          選.closest('label').classList.remove('correct','chosen-wrong');
+        });
+      });
+      分數顯示.style.display = 'none';
+      分數顯示.textContent = '';
+      核對按鈕.disabled = false;
+      if(下一組按鈕){ 下一組按鈕.classList.remove('shown'); }
+      delete 錯題記錄[組.id];
+      更新錯題本();
+    }
+
+    核對按鈕.addEventListener('click', 核對本組答案);
+    重做按鈕.addEventListener('click', 重新作答);
+
+    下一組按鈕.addEventListener('click', function(){
+      if(下一組按鈕.dataset.final){
+        顯示總成績();
+      } else {
+        const 目標 = document.querySelector(下一組按鈕.dataset.next);
+        if(目標){
+          目標.hidden = false;
+          目標.scrollIntoView({behavior:'smooth', block:'start'});
+        }
+      }
+    });
+  });
+
+  function 顯示總成績(){
+    let 總分 = 0;
+    ['quiz-group-1','quiz-group-2','quiz-group-3'].forEach(function(組id){
+      總分 = 總分 + (各組成績[組id] || 0);
+    });
+    const 總成績區 = document.getElementById('final-panel');
+    const 分數行 = document.getElementById('final-score');
+    const 評語行 = document.getElementById('final-text');
+    分數行.textContent = '合共答對 ' + 總分 + ' 題（共三十題）';
+    if(總分 === 30){
+      評語行.textContent = '滿分！你已完全掌握四課全部重點，非常出色。';
+    } else if(總分 >= 24){
+      評語行.textContent = '表現優秀！只差少許即達滿分，重溫錯題解釋即可更上一層樓。';
+    } else if(總分 >= 18){
+      評語行.textContent = '表現良好！建議回到上方四步重溫相關部分，再挑戰一次。';
+    } else {
+      評語行.textContent = '繼續加油！建議按四步順序重新溫習，再來挑戰三十題。';
+    }
+    const 錯題提示 = document.getElementById('final-wrong-note');
+    const 錯題數 = 30 - 總分;
+    錯題提示.textContent = 錯題數 === 0 ? '全對！錯題本空空如也。' : '合共答錯 ' + 錯題數 + ' 題，已全部收錄至錯題本。';
+    總成績區.hidden = false;
+    總成績區.scrollIntoView({behavior:'smooth', block:'start'});
+  }
+
+  const 重開按鈕 = document.getElementById('restart-all-btn');
+  重開按鈕.addEventListener('click', function(){
+    各組列表.forEach(function(組){
+      const 核對按鈕 = 組.querySelector('.check-btn');
+      const 分數顯示 = 組.querySelector('.group-score');
+      const 下一組按鈕 = 組.querySelector('.next-btn');
+      組.querySelectorAll('.q-block').forEach(function(題){
+        題.classList.remove('answered','right','wrong');
+        題.querySelectorAll('input[type=radio]').forEach(function(選){
+          選.checked = false;
+          選.closest('label').classList.remove('correct','chosen-wrong');
+        });
+      });
+      分數顯示.style.display = 'none';
+      分數顯示.textContent = '';
+      核對按鈕.disabled = false;
+      if(下一組按鈕){ 下一組按鈕.classList.remove('shown'); }
+    });
+    document.getElementById('wrap-2').hidden = true;
+    document.getElementById('wrap-3').hidden = true;
+    document.getElementById('final-panel').hidden = true;
+    Object.keys(錯題記錄).forEach(function(組id){ delete 錯題記錄[組id]; });
+    更新錯題本();
+    document.getElementById('quiz').scrollIntoView({behavior:'smooth', block:'start'});
+  });
+
+  function 更新錯題本(){
+    const 清單區 = document.getElementById('wrong-list');
+    const 統計區 = document.getElementById('wrong-summary');
+    let 全部 = [];
+    ['quiz-group-1','quiz-group-2','quiz-group-3'].forEach(function(組id){
+      if(錯題記錄[組id]){ 全部 = 全部.concat(錯題記錄[組id]); }
+    });
+    統計區.textContent = '累計收錄錯題：' + 全部.length + ' 題';
+    if(全部.length === 0){
+      清單區.innerHTML = '<div class="wrong-empty">尚未收錄任何錯題。完成測驗並核對答案後，答錯或漏答的題目會自動出現在這裡。</div>';
+      return;
+    }
+    let 內容 = '';
+    全部.forEach(function(錯){
+      內容 = 內容
+        + '<div class="wrong-card">'
+        + '<h4><span class="qnum">' + 錯.題號 + '</span>' + 錯.題目 + '</h4>'
+        + '<div class="wrong-row">'
+        + '<span class="wrong-your">我的答案：' + 錯.我的答案 + '</span>'
+        + '<span class="wrong-correct">正確答案：' + 錯.正確答案 + '</span>'
+        + '</div>'
+        + '<div class="wrong-explain">' + 錯.解釋 + '</div>'
+        + '</div>';
+    });
+    清單區.innerHTML = 內容;
+  }
+
+  const 錯題本按鈕 = document.getElementById('goto-wrong-btn');
+  錯題本按鈕.addEventListener('click', function(){
+    document.getElementById('wrongbook').scrollIntoView({behavior:'smooth', block:'start'});
+  });
+
+  更新錯題本();
+</script>
+</body>
+</html>
